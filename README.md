@@ -1,35 +1,31 @@
 # EcoSort
 
-# 🌱 EcoSort – AI Waste Classification Discord Bot
+# 🌱 EcoSort — AI Waste Classification Bot
 
-EcoSort adalah bot Discord berbasis Artificial Intelligence (AI) yang dirancang untuk membantu pengguna mengenali jenis sampah melalui gambar. EcoSort menggunakan model Machine Learning yang telah dilatih untuk mengklasifikasikan sampah, sehingga pengguna dapat mengetahui jenis sampah, rekomendasi tempat pembuangan, dampak lingkungan, serta solusi pengelolaannya.
+EcoSort adalah bot Discord berbasis Artificial Intelligence (AI) yang membantu pengguna mengenali jenis sampah melalui gambar. Bot ini menggunakan model Machine Learning yang telah dilatih untuk mengklasifikasikan sampah dan memberikan informasi tentang tempat pembuangan, dampak lingkungan, serta solusi pengelolaannya.
 
-## ♻️ Fitur
+## ✨ Features
 
-- **AI Waste Classification:** Mengidentifikasi jenis sampah dari gambar yang dikirim pengguna.
-- **Waste Bin Recommendation:** Memberikan rekomendasi tempat pembuangan sampah.
-- **Environmental Impact:** Menjelaskan dampak sampah terhadap lingkungan.
-- **Waste Solutions:** Memberikan solusi untuk mengurangi dan mengelola sampah.
-- **Environmental Facts:** Menyediakan fakta tentang lingkungan.
-- **Eco Tips:** Memberikan tips ramah lingkungan.
-- **Recycling Information:** Memberikan informasi tentang daur ulang.
-- **Ocean Protection:** Memberikan informasi tentang menjaga laut.
+- 🤖 AI Waste Classification — mengenali jenis sampah dari gambar.
+- 🗑️ Waste Disposal Recommendation — memberikan rekomendasi tempat sampah yang sesuai.
+- 🌍 Environmental Impact — menjelaskan dampak sampah terhadap lingkungan.
+- ♻️ Recycling Tips — memberikan tips daur ulang dan pengelolaan sampah.
+- 🌊 Ocean Protection — memberikan informasi tentang menjaga laut.
+- 📚 Environmental Facts — menyediakan fakta menarik tentang lingkungan.
 
-## 🤖 Cara Kerja AI
+## 🧠 How the AI Works
 
-EcoSort menggunakan model Machine Learning yang dilatih menggunakan gambar berbagai jenis sampah. Model ini menggunakan pendekatan image classification untuk mengenali gambar yang diberikan pengguna.
+EcoSort menggunakan model AI yang dilatih melalui Google Teachable Machine.
 
-Alur kerja EcoSort:
+1. Pengguna mengirimkan gambar sampah melalui command `!upload` di Discord.
+2. Bot menerima dan menyimpan gambar yang dikirim.
+3. Gambar diproses dan disesuaikan dengan ukuran input model.
+4. Model AI menganalisis gambar dan memprediksi kategori sampah.
+5. Bot menampilkan hasil klasifikasi, rekomendasi tempat sampah, dampak lingkungan, dan solusi.
 
-1. Pengguna mengirim gambar sampah melalui Discord menggunakan perintah `!upload`.
-2. Bot menerima dan menyimpan gambar.
-3. Gambar diproses agar sesuai dengan input model AI.
-4. Model AI memprediksi jenis sampah berdasarkan gambar.
-5. Bot menampilkan hasil klasifikasi, tingkat keyakinan, rekomendasi tempat sampah, dampak lingkungan, dan solusi.
+## ♻️ Waste Classification
 
-## 🗑️ Kategori Sampah
-
-Model EcoSort dirancang untuk mengenali kategori berikut:
+Model AI dirancang untuk mengenali beberapa kategori sampah, seperti:
 
 - Plastic
 - Paper
@@ -37,72 +33,61 @@ Model EcoSort dirancang untuk mengenali kategori berikut:
 - Metal
 - Glass
 
-## 💻 Teknologi yang Digunakan
+## 🛠️ Technologies Used
 
 - Python
 - Discord.py
 - TensorFlow
 - TF-Keras
 - NumPy
-- Pillow (PIL)
+- Pillow
 - Requests
 - Google Teachable Machine
 
-## 📌 Perintah Bot
+## 💬 Bot Commands
 
-| Perintah | Fungsi |
+| Command | Function |
 |---|---|
-| `!hello` | Menyapa bot |
-| `!heh` | Mengirim teks he berulang |
-| `!choose` | Memilih salah satu pilihan |
-| `!cool` | Menampilkan pesan |
-| `!meme` | Mengirim gambar meme |
+| `!hello` | Menampilkan sapaan |
+| `!heh` | Menampilkan respons |
+| `!choose` | Memilih opsi |
+| `!cool` | Menampilkan respons |
+| `!meme` | Mengirim meme |
 | `!duck` | Menampilkan gambar bebek |
 | `!fox` | Menampilkan gambar rubah |
 | `!fakta` | Menampilkan fakta lingkungan |
-| `!tips` | Menampilkan tips ramah lingkungan |
+| `!tips` | Memberikan tips lingkungan |
 | `!recycle` | Informasi daur ulang |
-| `!laut` | Informasi tentang menjaga laut |
-| `!upload` | Menganalisis gambar sampah |
-| `!perintah` | Menampilkan daftar perintah |
+| `!laut` | Informasi perlindungan laut |
+| `!upload` | Mengklasifikasikan gambar sampah |
+| `!perintah` | Menampilkan daftar command |
 
-## 📂 Struktur Proyek
+## 📂 Project Structure
 
-```text
-EcoSort/
-├── bot.py
-├── bot_logic.py
-├── keras_model.h5
-├── labels.txt
-├── uploads/
-├── images(MODUL 2)/
-└── README.md
-```
+- `bot.py` — kode utama bot Discord dan command.
+- `bot_logic.py` — logika AI, klasifikasi sampah, dan informasi lingkungan.
+- `keras_model.h5` — model AI yang telah dilatih.
+- `labels.txt` — daftar label klasifikasi.
+- `images(MODUL 2)` — gambar yang digunakan untuk fitur meme.
 
-## 🚀 Cara Menjalankan
+## 🚀 How to Run
 
-1. Clone atau download repositori EcoSort.
-2. Install library yang diperlukan.
-3. Pastikan file model `keras_model.h5` dan `labels.txt` tersedia.
-4. Masukkan token Discord bot ke dalam `bot.py`.
-5. Jalankan bot menggunakan Python.
+1. Install Python dan library yang diperlukan.
+2. Siapkan `keras_model.h5` dan `labels.txt`.
+3. Masukkan token bot Discord ke dalam kode `bot.py`.
+4. Jalankan bot menggunakan:
 
-```bash
-python bot.py
-```
+   `python bot.py`
 
-## 📸 Screenshot
+## 📸 Demo
 
-Tambahkan screenshot bot EcoSort yang sedang bekerja di Discord di bagian ini.
-
-Contoh:
+Screenshot penggunaan EcoSort akan ditampilkan di bagian ini.
 
 ![EcoSort Discord Bot](images/screenshot.png)
 
-## 🌍 Tujuan Proyek
+## 🌎 Project Purpose
 
-EcoSort dibuat untuk membantu meningkatkan kesadaran masyarakat terhadap pengelolaan sampah dan pentingnya menjaga lingkungan. Dengan memanfaatkan teknologi AI, EcoSort diharapkan dapat membantu pengguna mengenali sampah dan mengambil langkah yang lebih ramah lingkungan.
+EcoSort dibuat untuk membantu meningkatkan kesadaran tentang pemilahan dan pengelolaan sampah melalui teknologi Artificial Intelligence. Dengan mengidentifikasi sampah dan memberikan informasi yang bermanfaat, EcoSort diharapkan dapat membantu pengguna memahami pentingnya menjaga lingkungan.
 
----
+**Let's sort waste and protect our planet! 🌱♻️**
 
-**Let's make the Earth cleaner with AI! 🌱♻️**
